@@ -45,5 +45,6 @@ Highlights
 Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
+Adam Musiał - debugging, documentation improvements, CI/CD setup
 
 """
